@@ -1,0 +1,14 @@
+# Ignore backend dependencies and secrets
+backend/node_modules/
+backend/.env
+
+# Ignore user uploads (highly recommended)
+backend/uploads/
+
+# Ignore frontend dependencies and production builds
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# System files
+.DS_Store
